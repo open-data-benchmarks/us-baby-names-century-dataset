@@ -1,0 +1,66 @@
+{
+  "repo": "us-baby-names-century-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "StateNames.parquet",
+      "rows": 5647426,
+      "bytes": 15510406,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "State",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Count",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "NationalNames.parquet",
+      "rows": 1825433,
+      "bytes": 7697891,
+      "columns": [
+        {
+          "column": "Id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Gender",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Count",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
